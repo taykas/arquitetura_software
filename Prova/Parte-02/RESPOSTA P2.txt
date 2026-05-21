@@ -1,0 +1,8 @@
+== PROVA ARQUITETURA DE SOFTWARE P2 ==
+
+- Parte 2:
+
+*x. o que eu mudaria*
+*x.y o que está de errado e o que causaria*
+
+Não tem UseCase (?

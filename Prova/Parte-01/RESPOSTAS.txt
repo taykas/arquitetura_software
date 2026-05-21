@@ -1,0 +1,21 @@
+== PROVA ARQUITETURA DE SOFTWARE ==
+
+- Parte 1:
+Objeto Carro
+
+*x. o que eu mudaria*
+*x.y o que está de errado e o que causaria*
+
+1. private PneuDeEstrada pneu = new();
+1.1 Isso não permitirá que o objeto uno tenha um pneu diferente por que entá acoplado diretamente a classe de PneuDeEstrada.
+
+2. private Placa placa = new(new(new("curitiba")));
+2.1 A placa do carro sempre sendo apenas de Curitiba, criar outro objeto de carro toda vez que um carro tiver placa de outro estado.
+
+3.   public string CidadeDeOrigem()
+    => placa.Estado.Cidade.Name;
+3.1  Esse bloco deixa o código duro, pois ao alterar algo dentro desse fluxo, irá quebrar essa parte de código.
+
+Interface ICarro
+
+1. É uma interface gigantesca, possui funcionalidades que poderiam ser dividas.
